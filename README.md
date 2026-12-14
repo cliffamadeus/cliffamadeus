@@ -1,9 +1,21 @@
-<h1 align="center">Hi 👋, I'm Cliff Amadeus</h1>
 
-<h3 align="center">Git Gud</h3>
+<h1 align="center">
+  <code>cliff@fedora❯</code>
+</h1>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=cliffamadeus&label=Profile%20views&color=0e75b6&style=flat" alt="cliffamadeus" /> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=cliffamadeus&label=PROFILE+VIEWS&color=3c6eb4&style=flat" alt="Profile views">
+</p>
 
-📫 Reach me at **dev.clfm5t12@gmail.com**
+```bash
+❯ whoami
+Cliff Amadeus
 
-💭 Thinking about living on a farm
+❯ echo $EMAIL
+cafevangelio@gmail.com
+
+❯ cat thoughts.txt
+Thinking about making ice cream for living.
+
+❯ _
+```
